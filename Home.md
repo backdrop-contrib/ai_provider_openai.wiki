@@ -1,5 +1,3 @@
-## AI Provider OpenAI
-
 Connect Backdrop’s AI features to OpenAI models using an OpenAI API key. Use it for chat, image generation, search embeddings, speech generation and transcription, or content moderation. Choose a model that supports the task.
 
 ## Set up
